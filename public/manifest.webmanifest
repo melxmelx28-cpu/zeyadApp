@@ -1,0 +1,15 @@
+{
+  "name": "zeyadApp — Free Music, Anywhere",
+  "short_name": "zeyadApp",
+  "description": "Free music streaming, playlists, favorites and offline downloads. No accounts, no payments.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0e",
+  "theme_color": "#0b0b0e",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "categories": ["music", "entertainment"]
+}

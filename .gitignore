@@ -40,3 +40,6 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 .zcode-site/
+
+# master catalog source (split parts under src/data/catalog are tracked instead)
+/src/data/catalog.json
